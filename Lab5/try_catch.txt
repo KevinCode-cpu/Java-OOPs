@@ -1,0 +1,19 @@
+// try and catch used for errors handling in jave 
+
+// try {
+// code has an error checking }
+// catch (Exception e) {
+// handle the error }
+
+
+If error occurs → jumps to catch
+If no error → catch is skipped
+
+
+try {
+    int arr[] = {1, 2, 3};
+    System.out.println(arr[5]); // ❌ index error
+}
+catch (Exception e) {
+    System.out.println("Array index out of bound");
+}
